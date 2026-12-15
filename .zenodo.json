@@ -1,0 +1,33 @@
+{
+  "title": "jvm-fit: does the JVM fit in its Kubernetes container?",
+  "description": "<p>Checks heap plus non-heap memory against the container memory limit, CPU limits and GC choice, and probes, with rules verified on real JDKs.</p><p>Project page: <a href=\"https://zhukovskyi.space/tools/jvm-fit/\">https://zhukovskyi.space/tools/jvm-fit/</a></p>",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Zhukovskyi, Andrii"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "jvm",
+    "java",
+    "kubernetes",
+    "oomkilled",
+    "memory",
+    "cli",
+    "devops"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zhukovskyi.space/tools/jvm-fit/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/andronaft/jvm-fit",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
